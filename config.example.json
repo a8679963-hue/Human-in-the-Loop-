@@ -1,0 +1,6 @@
+{
+  "webhook_secret": "change_me_to_a_long_random_string",
+  "claude_api_key": "YOUR_CLAUDE_API_KEY_HERE",
+  "claude_model": "claude-3-haiku-20240307",
+  "slack_webhook_url": "YOUR_SLACK_WEBHOOK_URL_HERE"
+}
